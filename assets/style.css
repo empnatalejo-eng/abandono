@@ -1,0 +1,192 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+   assets/style.css
+   Estilos globales para el dashboard de Rotación Laboral.
+   Dash carga automáticamente todos los archivos en /assets.
+───────────────────────────────────────────────────────────────────────────── */
+
+/* ── Fuentes ─────────────────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── Reset y base ────────────────────────────────────────────────────────── */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #f2f2fc;
+    color: #2d2d4e;
+    margin: 0;
+    padding: 0;
+}
+
+/* ── Navbar ──────────────────────────────────────────────────────────────── */
+.navbar-custom {
+    background: linear-gradient(135deg, #4a4a8a 0%, #7b7bcb 100%);
+    padding: 0.8rem 1.5rem;
+    box-shadow: 0 3px 15px rgba(74, 74, 138, 0.25);
+}
+
+.navbar-brand-text {
+    color: #ffffff !important;
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: 0.02em;
+}
+
+.navbar-subtitle {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.78rem;
+    font-weight: 400;
+    margin-left: 0.5rem;
+}
+
+/* ── Tabs ────────────────────────────────────────────────────────────────── */
+.custom-tabs .nav-link {
+    color: #5c5ca8;
+    font-weight: 500;
+    font-size: 0.88rem;
+    border: none !important;
+    border-bottom: 3px solid transparent !important;
+    padding: 0.75rem 1.1rem;
+    border-radius: 0 !important;
+    transition: all 0.2s ease;
+    background: transparent !important;
+}
+
+.custom-tabs .nav-link:hover {
+    color: #3a3a7c;
+    border-bottom-color: #c3b1e1 !important;
+    background: rgba(195, 177, 225, 0.1) !important;
+}
+
+.custom-tabs .nav-link.active {
+    color: #3a3a7c !important;
+    border-bottom-color: #7b7bcb !important;
+    font-weight: 700;
+    background: transparent !important;
+}
+
+.tab-bar-wrapper {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e8e8f8;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    padding: 0 1.5rem;
+}
+
+/* ── Cards ───────────────────────────────────────────────────────────────── */
+.card {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* ── Contenedor principal ────────────────────────────────────────────────── */
+.content-wrapper {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+/* ── Inputs y selects ────────────────────────────────────────────────────── */
+.form-control, .form-select {
+    border: 1.5px solid #d8d8f0;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #7b7bcb;
+    box-shadow: 0 0 0 3px rgba(123, 123, 203, 0.15);
+}
+
+/* ── Sliders (Dash) ──────────────────────────────────────────────────────── */
+.rc-slider-track {
+    background-color: #7b7bcb !important;
+}
+
+.rc-slider-handle {
+    border-color: #7b7bcb !important;
+}
+
+.rc-slider-handle:focus {
+    box-shadow: 0 0 0 4px rgba(123, 123, 203, 0.2) !important;
+}
+
+/* ── Botones ─────────────────────────────────────────────────────────────── */
+.btn-primary {
+    background-color: #7b7bcb !important;
+    border-color: #7b7bcb !important;
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #5c5ca8 !important;
+    border-color: #5c5ca8 !important;
+    box-shadow: 0 4px 12px rgba(123, 123, 203, 0.4);
+    transform: translateY(-1px);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+/* ── Badges ──────────────────────────────────────────────────────────────── */
+.badge {
+    font-weight: 500;
+}
+
+/* ── Dropdown de Dash ────────────────────────────────────────────────────── */
+.Select-control {
+    border: 1.5px solid #d8d8f0 !important;
+    border-radius: 8px !important;
+}
+
+.Select-control:hover {
+    border-color: #7b7bcb !important;
+}
+
+/* ── Scrollbar personalizado ─────────────────────────────────────────────── */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f0f0fa;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c3b1e1;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #7b7bcb;
+}
+
+/* ── Utilidades de animación ─────────────────────────────────────────────── */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0);   }
+}
+
+.tab-content > .active {
+    animation: fadeIn 0.25s ease;
+}
+
+/* ── Responsivo ──────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+    .navbar-subtitle {
+        display: none;
+    }
+
+    .custom-tabs .nav-link {
+        font-size: 0.78rem;
+        padding: 0.6rem 0.7rem;
+    }
+
+    .content-wrapper {
+        padding: 1rem 0.75rem;
+    }
+}
